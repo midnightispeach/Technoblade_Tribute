@@ -1,0 +1,130 @@
+.create-page {
+    width: 1920px;
+    height: 945px;
+    background: #000000;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 44px;
+    box-sizing: border-box;
+}
+
+.title-block {
+    width: 668px;
+    height: 115px;
+    background: #1B1B1B;
+    border-radius: 10px;
+}
+
+#titleInput {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 0 20px;
+    box-sizing: border-box;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 32px;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+#titleInput::placeholder {
+    color: #FFFFFF;
+    opacity: 0.7;
+}
+
+.upload-block {
+    width: 668px;
+    height: 552px;
+    background: #1B1B1B;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#fileInput {
+    display: none;
+}
+
+.upload-text {
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 32px;
+    line-height: 60px;
+    letter-spacing: 2px;
+    color: #FFFFFF;
+    text-align: center;
+    pointer-events: none;
+}
+
+.upload-block:hover {
+    cursor: pointer;
+}
+
+#createBtn {
+    width: 488px;
+    height: 73px;
+    background: #B4945B;
+    border: none;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 24px;
+    color: #000000;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#createBtn:hover {
+    background: #D4B47B;
+    transform: scale(1.03);
+}
+
+@media (max-width: 768px) {
+    .desktop {
+        display: flex !important;
+        flex-direction: column !important;
+        height: auto !important;
+        width: 768px !important;
+    }
+    .header {
+        position: relative !important;
+        width: 768px !important;
+        height: 147.26px !important;
+        top: auto !important;
+        left: auto !important;
+    }
+    .create-page {
+        position: relative !important;
+        width: 768px !important;
+        height: auto !important; 
+        min-height: 1375px !important;
+        top: auto !important;
+        left: auto !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        gap: 60px !important;
+    }
+    .title-block, .upload-block {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        width: 700px !important;
+    }
+    .upload-block {
+        height: 600px !important;
+    }
+    .footer {
+        position: relative !important;
+        width: 768px !important;
+        height: 186.41px !important;
+        top: auto !important;
+        left: auto !important;
+        margin-top: auto !important;
+    }
+}

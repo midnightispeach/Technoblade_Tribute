@@ -1,0 +1,136 @@
+.merch-page {
+    width: 1920px;
+    height: 945px;
+    background: #000000;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    padding: 40px 0;
+    box-sizing: border-box;
+}
+
+.merch-title {
+    width: 958px;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 32px;
+    line-height: 40px;
+    text-align: center;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.merch-description {
+    width: 1754px;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 32px;
+    line-height: 43px;
+    text-align: center;
+    color: #B4945B;
+    margin: 0;
+}
+
+.merch-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16.63px;
+    width: 1330.69px;
+    height: 420px;
+}
+
+.merch-item {
+    width: 309.11px;
+    height: 361.78px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+.merch-item:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 15px 30px rgba(254, 205, 122, 0.4);
+    z-index: 10;
+}
+
+.merch-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.merch-item:hover .merch-image {
+    transform: scale(1.12);
+}
+
+.catalog-btn {
+    width: 576px;
+    height: 73px;
+    background: #B4945B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 24px;
+    color: #000000;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.catalog-btn:hover {
+    background: #D4B47B;
+    transform: scale(1.03);
+}
+
+@media (max-width: 768px) {
+    .merch-page {
+        width: 768px !important;
+        height: auto !important;
+        min-height: calc(1709px - 147px - 186px) !important;
+        gap: 60px !important;
+        padding: 80px 20px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: flex-start !important;
+        position: relative !important;
+        top: 0 !important;
+        left: 0 !important;
+    }
+    .merch-title {
+        width: 700px !important;
+        font-size: 36px !important;
+        line-height: 1.3 !important;
+    }
+    .merch-description {
+        width: 700px !important;
+        font-size: 30px !important;
+        line-height: 1.4 !important;
+        color: #B4945B;
+    }
+    .merch-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 30px !important;
+        width: 700px !important;
+        height: auto !important;
+    }
+    .merch-item {
+        width: 100% !important;
+        height: 380px !important;
+        border-radius: 15px !important;
+    }
+    .merch-item:hover {
+        transform: none !important;
+    }
+    .catalog-btn {
+        width: 600px !important;
+        height: 100px !important;
+        font-size: 32px !important;
+        margin-top: 40px !important;
+    }
+}

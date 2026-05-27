@@ -1,0 +1,146 @@
+.profile-page {
+    min-height: 945px;
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #FFF;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+}
+
+.profile-container {
+    background: #1B1B1B;
+    padding: 60px;
+    border-radius: 10px;
+    width: 668px;
+    text-align: center;
+}
+
+.profile-container h1 {
+    font-size: 48px;
+    margin-bottom: 60px;
+    color: #FFFFFF;
+}
+
+.current-nick {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #FFFFFF;
+}
+
+#newNick {
+    width: 100%;
+    height: 73px;
+    background: #333333;
+    border: none;
+    border-radius: 10px;
+    padding: 0 20px;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 24px;
+    color: #FFFFFF;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+}
+
+#newNick::placeholder {
+    color: #FFFFFF;
+    opacity: 0.7;
+}
+
+.profile-btn {
+    width: 100%;
+    height: 73px;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 24px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#changeBtn {
+    background: #B4945B;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+#changeBtn:hover {
+    background: #D4B47B;
+    transform: scale(1.03);
+}
+
+#logoutBtn {
+    background: #8b1c1c;
+    color: #FFFFFF;
+}
+
+#logoutBtn:hover {
+    background: #a82c2c;
+    transform: scale(1.03);
+}
+
+#message {
+    margin-top: 30px;
+    color: #FF5555;
+    font-size: 24px;
+}
+
+@media (max-width: 768px) {
+    .desktop {
+        width: 768px !important;
+        height: auto !important;
+        display: block !important;
+        position: relative !important;
+        overflow-x: hidden !important;
+    }
+    .header {
+        position: relative !important;
+        width: 768px !important;
+        height: 147.26px !important;
+        top: auto !important;
+        left: auto !important;
+    }
+    .profile-page {
+        width: 768px !important;
+        min-height: 100vh !important;
+        padding: 40px 20px !important;
+        box-sizing: border-box !important;
+        justify-content: flex-start !important;
+        padding-top: 80px !important;
+    }
+    .profile-container {
+        width: 90% !important;
+        max-width: 600px !important;
+        padding: 40px 30px !important;
+        box-sizing: border-box !important;
+    }
+    .profile-container h1 {
+        font-size: 36px !important;
+        margin-bottom: 40px !important;
+    }
+    .current-nick {
+        font-size: 26px !important;
+        margin-bottom: 30px !important;
+    }
+    #newNick {
+        height: 70px !important;
+        font-size: 22px !important;
+        margin-bottom: 25px !important;
+    }
+    .profile-btn {
+        height: 70px !important;
+        font-size: 22px !important;
+    }
+    #message {
+        font-size: 20px !important;
+        margin-top: 20px !important;
+    }
+    .footer {
+        position: relative !important;
+        width: 768px !important;
+        height: 186.41px !important;
+        top: auto !important;
+        left: auto !important;
+    }
+}

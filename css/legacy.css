@@ -1,0 +1,481 @@
+.legacy-main {
+    position: relative;
+    width: 1920px;
+    height: 3193px;
+    background: #000000;
+}
+
+.legacy-section {
+    position: absolute;
+    width: 1920px;
+    height: 1045px;
+    left: 0px;
+}
+
+.section-1 { top: 0px; }
+.section-2 { top: 1045px; }
+.section-3 { top: 2090px; }
+
+.section-title {
+    position: absolute;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 32px;
+    line-height: 28px;
+    text-align: center;
+    color: #B4945B;
+}
+
+.quotes-part {
+    position: absolute;
+    width: 1785px;
+    height: 944px;
+    left: 66px;
+    top: 51px;
+}
+
+.quotes-title {
+    width: 1785px;
+    height: 28px;
+    left: 0px;
+    top: 0px;
+}
+
+.quotes {
+    position: absolute;
+    width: 1785px;
+    height: 774px;
+    left: 0;
+    top: 102px;
+}
+
+.group { position: absolute; }
+
+.group5 {
+    width: 842px;
+    height: 421px;
+    left: 270px;
+    top: 0;
+}
+
+.group4 {
+    width: 578px;
+    height: 289px;
+    left: 607px;
+    top: 485px;
+}
+
+.group3 {
+    width: 652px;
+    height: 326px;
+    left: 1077px;
+    top: 26px;
+}
+
+.group2 {
+    width: 620px;
+    height: 310px;
+    left: 1165px;
+    top: 404px;
+}
+
+.group1 {
+    width: 562px;
+    height: 274px;
+    left: 0;
+    top: 368px;
+}
+
+.quote-bg1 { width: 100%; height: 100%; background: url(pics/фонцитат1.svg) no-repeat center/cover; }
+.quote-bg2 { width: 100%; height: 100%; background: url(pics/фонцитат2.svg) no-repeat center/cover; }
+.quote-bg3 { width: 100%; height: 100%; background: url(pics/фонцитат3.svg) no-repeat center/cover; }
+.quote-bg4 { width: 100%; height: 100%; background: url(pics/фонцитат4.svg) no-repeat center/cover; }
+.quote-bg5 { width: 100%; height: 100%; background: url(pics/фонцитат5.svg) no-repeat center/cover; }
+
+.quote-text {
+    position: absolute;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    text-align: center;
+}
+
+.group5 .quote-text {
+    width: 772px;
+    height: 300px;
+    left: 35px;
+    top: 61px;
+    font-size: 34px;
+    line-height: 43px;
+    color: #000000;
+}
+
+.group4 .quote-text {
+    width: 536px;
+    height: 220px;
+    left: 21px;
+    top: 35px;
+    font-size: 35px;
+    line-height: 44px;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.group3 .quote-text {
+    width: 591px;
+    height: 216px;
+    left: 30px;
+    top: 51px;
+    font-size: 34px;
+    line-height: 43px;
+    color: #E2C797;
+}
+
+.group2 .quote-text {
+    width: 588px;
+    height: 170px;
+    left: 16px;
+    top: 73px;
+    font-size: 38px;
+    line-height: 47px;
+    color: #000000;
+}
+
+.group1 .quote-text {
+    width: 445px;
+    height: 136px;
+    left: 58px;
+    top: 69px;
+    font-size: 36px;
+    line-height: 45px;
+    color: #000000;
+}
+
+.initiatives {
+    position: absolute;
+    width: 1780px;
+    height: 947.3px;
+    left: 70px;
+    top: 49px;
+}
+
+.initiatives-title {
+    position: absolute;
+    width: 1780px;
+    height: 28px;
+    left: 0;
+    top: 0;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 32px;
+    line-height: 28px;
+    text-align: center;
+    color: #B4945B;
+}
+
+.board {
+    position: absolute;
+    width: 1780px;
+    height: 825px;
+    left: 0;
+    top: 122px;
+}
+
+.board-bg { width: 100%; height: 100%; background: url(pics/ФотоЗадникаИнициативы.svg) no-repeat center/cover; }
+
+.init-text {
+    position: absolute;
+    width: 988px;
+    height: 627px;
+    left: 54px;
+    top: 99px;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 36px;
+    line-height: 48px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.father-image {
+    position: absolute;
+    width: 664px;
+    height: 740px;
+    left: 1063px;
+    top: 43px;
+    background: url(pics/отецтехно.svg) no-repeat center/cover;
+    border-radius: 16px;
+}
+
+.memorial {
+    position: absolute;
+    width: 1780px;
+    height: 946px;
+    left: 70px;
+    top: 50px;
+}
+
+.hypixel-title {
+    position: absolute;
+    width: 1780px;
+    height: 28px;
+    left: 0;
+    top: 0;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 32px;
+    line-height: 28px;
+    text-align: center;
+    color: #B4945B;
+}
+
+.memorial-text {
+    position: absolute;
+    width: 1780px;
+    height: 288px;
+    left: 0;
+    top: 81px;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 32px;
+    line-height: 32px;
+    text-align: center;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.memorial-image {
+    position: absolute;
+    width: 1046px;
+    height: 524px;
+    left: 367px;
+    top: 422px;
+    background: url(pics/МемориалТехно.svg) no-repeat center/cover;
+}
+
+
+@media (max-width: 768px) {
+    .desktop {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 768px !important;
+        height: auto !important;
+        min-height: 100vh !important;
+        position: relative !important;
+    }
+
+    .header {
+        position: relative !important;
+        width: 768px !important;
+        height: 147.26px !important;
+        top: auto !important;
+        left: auto !important;
+    }
+
+    .legacy-main {
+        position: relative !important;
+        width: 768px !important;
+        height: auto !important;
+        top: auto !important;
+        left: auto !important;
+        overflow: visible !important;
+    }
+
+    .legacy-section {
+        position: relative !important;
+        width: 768px !important;
+        height: auto !important;
+        left: 0px !important;
+        top: auto !important;
+        padding: 40px 0 !important;
+    }
+
+    .section-title {
+        position: relative !important;
+        width: 100% !important;
+        text-align: center !important;
+        margin-bottom: 30px !important;
+        font-size: 28px !important;
+    }
+
+    .quotes-part {
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        left: auto !important;
+        top: auto !important;
+        padding: 0 40px !important;
+        box-sizing: border-box !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .quotes-title {
+        position: relative !important;
+        width: 100% !important;
+        margin-bottom: 40px !important;
+        text-align: center !important;
+    }
+
+    .quotes {
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        left: auto !important;
+        top: auto !important;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 30px !important;
+    }
+
+    .group {
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        left: auto !important;
+        top: auto !important;
+        margin: auto !important;
+        padding-bottom: 50% !important;
+        box-sizing: border-box !important;
+    }
+
+    .quote-bg1, .quote-bg2, .quote-bg3, .quote-bg4, .quote-bg5 {
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        background-size: cover !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+    }
+
+    .quote-text {
+        position: absolute !important;
+        width: 90% !important;
+        height: auto !important;
+        left: 5% !important;
+        top: 50% !important;
+        transform: translateY(-50%) !important;
+        font-size: 20px !important;
+        line-height: 1.3 !important;
+    }
+
+    .initiatives {
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        left: auto !important;
+        top: auto !important;
+        padding: 0 40px !important;
+        box-sizing: border-box !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .initiatives-title {
+        position: relative !important;
+        width: 100% !important;
+        margin-bottom: 30px !important;
+        text-align: center !important;
+        font-size: 28px !important;
+    }
+
+    .board {
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        left: auto !important;
+        top: auto !important;
+        overflow: hidden !important;
+    }
+
+    .board-bg {
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        background: url(pics/ФотоЗадникаИнициативы.svg) no-repeat center/cover !important;
+    }
+
+    .init-text {
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        left: 0 !important;
+        top: 0 !important;
+        font-size: 24px !important;
+        line-height: 1.4 !important;
+        text-align: center !important;
+        padding: 60px 20px 30px 20px !important;
+        box-sizing: border-box !important;
+        z-index: 2 !important;
+    }
+
+    .father-image {
+        position: relative !important;
+        width: 90% !important;
+        max-width: 664px !important;
+        height: 0 !important;
+        padding-bottom: 111% !important;
+        margin: 0 auto !important;
+        left: auto !important;
+        top: auto !important;
+        background: url(pics/отецтехно.svg) no-repeat center/contain !important;
+        border-radius: 16px !important;
+        z-index: 2 !important;
+    }
+
+    .memorial {
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        left: auto !important;
+        top: auto !important;
+        padding: 0 40px !important;
+        box-sizing: border-box !important;
+    }
+
+    .hypixel-title {
+        position: relative !important;
+        width: 100% !important;
+        margin-bottom: 30px !important;
+    }
+
+    .memorial-text {
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        left: auto !important;
+        top: auto !important;
+        font-size: 24px !important;
+        line-height: 1.4 !important;
+        margin-bottom: 30px !important;
+    }
+
+    .memorial-image {
+        position: relative !important;
+        width: 90% !important;
+        height: auto !important;
+        left: auto !important;
+        top: auto !important;
+        margin: auto !important;
+        display: block !important;
+        padding-bottom: 45% !important;
+        background-size: cover !important;
+    }
+
+    .footer {
+        position: relative !important;
+        width: 768px !important;
+        height: 186.41px !important;
+        top: auto !important;
+        left: auto !important;
+        margin-top: auto !important;
+    }
+}
+

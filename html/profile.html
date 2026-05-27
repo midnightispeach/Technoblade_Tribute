@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Профиль</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/profile.css">
+    <script src="../js/header.js" defer></script>
+    <script src="../js/scale.js"></script>
+    <script src="../js/profile.js" defer></script>
+</head>
+<body>
+    <div class="desktop">
+        <div class="header">
+            <div class="container">
+                <div class="frame-1">
+                    <div class="pig-logo"></div>
+                    <div class="technoblade-title">TECHNOBLADE</div>
+                    <div class="pig-logo"></div>
+                </div>
+                <div class="frame-2">
+                    <a href="index.html" class="nav-link main">Главная</a>
+                    <div class="nav-item-dropdown">
+                        <a href="#" class="nav-link info" id="infoBtn">Информация</a>
+                        <div class="dropdown-menu" id="infoMenu">
+                            <a href="history.html" class="dropdown-link">История</a>
+                            <a href="legacy.html" class="dropdown-link">Наследие</a>
+                        </div>
+                    </div>
+                    <a href="gallery.html" class="nav-link gallery">Галерея</a>
+                    <a href="merch.html" class="nav-link merch">Мерч</a>
+                    <a href="tribute.html" class="nav-link tribute">Дань уважения</a>
+                    <a href="login.html" class="nav-link auth">Авторизация</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-page">
+            <div class="profile-container">
+                <h1>Ваш профиль</h1>
+                <p class="current-nick">Текущий ник: <span id="currentNick"></span></p>
+                <input type="text" id="newNick" placeholder="Новый ник">
+                <button id="changeBtn" class="profile-btn">Изменить ник</button>
+                <button id="logoutBtn" class="profile-btn">Выйти из аккаунта</button>
+                <p id="message"></p>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-social">
+                    <a href="https://x.com/Technothepig" class="footer-link">Twitter</a>
+                    <a href="https://www.youtube.com/@technoblade" class="footer-link">YouTube</a>
+                    <a href="https://www.reddit.com/user/Team-Technoblade/" class="footer-link">Reddit</a>
+                </div>
+                <div class="footer-copyright">© 2025 Technoblade. Все права защищены.</div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

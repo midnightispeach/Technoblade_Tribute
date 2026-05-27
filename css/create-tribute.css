@@ -1,0 +1,174 @@
+.create-tribute-page {
+    width: 1920px;
+    min-height: 945px;
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 100px;
+    box-sizing: border-box;
+    color: #FFFFFF;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+}
+
+.page-title {
+    font-size: 48px;
+    text-align: center;
+    margin-bottom: 60px;
+    margin-top: 20px;
+    line-height: 48px;
+}
+
+.page-subtitle {
+    font-size: 32px;
+    color: #FFFFFF;
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 10px;
+}
+
+#messageInput {
+    width: 100%;
+    max-width: 1200px;
+    height: 400px;
+    background: #E2C797;
+    border: none;
+    border-radius: 15px;
+    padding: 40px;
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 28px;
+    color: #000;
+    resize: none;
+    margin-bottom: 60px;
+}
+
+.color-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    font-size: 32px;
+    margin-bottom: 80px;
+}
+
+.color-options {
+    display: flex;
+    gap: 20px;
+}
+
+.color-box {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 4px solid transparent;
+}
+
+.color-box.beige { background: #E2C797; }
+.color-box.pink { background: #CF7777; }
+.color-box.selected { border-color: #B4945B; }
+
+.buttons {
+    display: flex;
+    gap: 40px;
+}
+
+#deleteBtn {
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 32px;
+    width: 400px;
+    height: 80px;
+    background: #c44c4c;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    cursor: pointer;
+}
+
+#deleteBtn:hover { background: #d45c5c; }
+
+#publishBtn {
+    font-family: 'Minecraft Rus', Arial, sans-serif;
+    font-size: 32px;
+    width: 400px;
+    height: 80px;
+    background: #B4945B;
+    border: none;
+    border-radius: 10px;
+    color: #000;
+    cursor: pointer;
+}
+
+#publishBtn:hover { background: #D4B47B; }
+
+@media (max-width: 768px) {
+    .desktop {
+        width: 768px !important;
+        height: auto !important;
+        display: block !important;
+        position: relative !important;
+        overflow-x: hidden !important;
+    }
+    .header {
+        position: relative !important;
+        width: 768px !important;
+        height: 147.26px !important;
+        top: auto !important;
+        left: auto !important;
+    }
+    .create-tribute-page {
+        width: 768px !important;
+        min-height: 100vh !important;
+        padding: 40px 20px !important;
+        box-sizing: border-box !important;
+    }
+    .page-title {
+        font-size: 36px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 30px !important;
+        width: 100% !important;
+    }
+    .page-subtitle {
+        font-size: 24px !important;
+        margin-bottom: 30px !important;
+    }
+    #messageInput {
+        width: 100% !important;
+        height: 350px !important;
+        padding: 25px !important;
+        font-size: 22px !important;
+        margin-bottom: 40px !important;
+        box-sizing: border-box !important;
+    }
+    .color-section {
+        flex-direction: column !important;
+        gap: 20px !important;
+        margin-bottom: 60px !important;
+        font-size: 28px !important;
+    }
+    .color-options {
+        gap: 25px !important;
+    }
+    .color-box {
+        width: 70px !important;
+        height: 70px !important;
+    }
+    .buttons {
+        flex-direction: column !important;
+        width: 100% !important;
+        gap: 20px !important;
+        align-items: center !important;
+    }
+    #deleteBtn, #publishBtn {
+        width: 100% !important;
+        max-width: 500px !important;
+        height: 70px !important;
+        font-size: 26px !important;
+    }
+    .footer {
+        position: relative !important;
+        width: 768px !important;
+        height: 186.41px !important;
+        top: auto !important;
+        left: auto !important;
+    }
+}
